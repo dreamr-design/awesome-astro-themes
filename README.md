@@ -23,6 +23,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Business and landing pages](#business-and-landing-pages)
 - [Documentation](#documentation)
 - [Portfolios and resumes](#portfolios-and-resumes)
+- [Shops](#shops)
 - [Contributing](#contributing)
 
 ## Apps and dashboards
@@ -50,6 +51,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [DataNova](https://github.com/mearashadowfax/DataNova) - Product site with downloads and a support hub, backed by a CMS, a database and working forms.
 - [Folex Lite](https://github.com/getastrothemes/folex-lite-astro) - Startup or agency site edited in Markdown, with Tina and Sanity CMS editions available.
 - [Foxi](https://github.com/oxygenna-themes/foxi-astro-theme) - SaaS marketing site of ten pages, including pricing, features, a changelog and an FAQ.
+- [Merrow](https://github.com/dreamr-design/merrow-astro) - A luxury real estate brokerage: listings, services, fees.
 - [ScrewFast](https://github.com/mearashadowfax/ScrewFast) - Company site with a product catalog, blog and docs, in English and French with RTL support.
 - [Sendit](https://github.com/CloudCannon/sendit-astro-template) - Marketing site with a blog whose pages can be edited visually in CloudCannon.
 - [Tailcast](https://github.com/matt765/Tailcast) - Dark startup site of eight pages, including services, careers and a blog.
@@ -66,6 +68,11 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Dante](https://github.com/JustGoodUI/dante-astro-theme) - Single-author portfolio and blog with a bio hero, project pages and a subscription form.
 - [Dark Minimal](https://github.com/Gothsec/dark-minimal) - Dark developer portfolio with a working contact form and a spot for a Spotify album.
 - [Starfolio](https://github.com/webrating/starfolio) - Developer portfolio with work history, projects and a blog, filled in from three files.
+
+## Shops
+
+- [Anther](https://github.com/dreamr-design/anther-astro) - An editorial flower studio: weekly subscriptions, events, and workshops.
+- [Sublevel](https://github.com/dreamr-design/sublevel-astro) - A music sample site: sample packs for sale plus DJ tools; modern, sexy, sleek and simple.
 
 <!-- awesome:footer -->
 ## Contributing
