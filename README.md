@@ -45,8 +45,8 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Astroplate](https://github.com/zeon-studio/astroplate) - General-purpose site with a multi-author blog, search, several languages and 15+ ready pages.
 - [Astroship](https://github.com/surjithctly/astroship) - Compact starter site for startups, with landing, contact and blog pages.
 - [AstroWind](https://github.com/arthelokyo/astrowind) - Marketing site with a blog and over 30 page sections, from pricing tables to timelines.
-- [Bramblecut](https://github.com/dreamr-design/farm-csa-astro) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
-- [Brasswick](https://github.com/dreamr-design/coffee-roaster-astro) - A specialty coffee roaster.
+- [Bramblecut](https://github.com/dreamr-design/bramblecut-astro) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
+- [Brasswick](https://github.com/dreamr-design/brasswick-astro) - A specialty coffee roaster.
 - [DataNova](https://github.com/mearashadowfax/DataNova) - Product site with downloads and a support hub, backed by a CMS, a database and working forms.
 - [Folex Lite](https://github.com/getastrothemes/folex-lite-astro) - Startup or agency site edited in Markdown, with Tina and Sanity CMS editions available.
 - [Foxi](https://github.com/oxygenna-themes/foxi-astro-theme) - SaaS marketing site of ten pages, including pricing, features, a changelog and an FAQ.
