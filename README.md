@@ -52,6 +52,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Folex Lite](https://github.com/getastrothemes/folex-lite-astro) - Startup or agency site edited in Markdown, with Tina and Sanity CMS editions available.
 - [Foxi](https://github.com/oxygenna-themes/foxi-astro-theme) - SaaS marketing site of ten pages, including pricing, features, a changelog and an FAQ.
 - [Merrow](https://github.com/dreamr-design/merrow-astro) - A luxury real estate brokerage: listings, services, fees.
+- [Otterlight](https://github.com/dreamr-design/otterlight-astro) - A modern dental clinic: calm, friendly, treatment plans.
 - [ScrewFast](https://github.com/mearashadowfax/ScrewFast) - Company site with a product catalog, blog and docs, in English and French with RTL support.
 - [Sendit](https://github.com/CloudCannon/sendit-astro-template) - Marketing site with a blog whose pages can be edited visually in CloudCannon.
 - [Tailcast](https://github.com/matt765/Tailcast) - Dark startup site of eight pages, including services, careers and a blog.
